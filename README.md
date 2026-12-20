@@ -10,10 +10,13 @@ We have exciting games and projects for you to explore, and we're always working
 
 ### Want to support us?
 
-Follow TPLG Studio on itch.io, try out our games, and stay tuned for future releases. Every follow, download, and bit of support helps us grow and create even more amazing games!
+Follow TPLG Studio on itch.io, join our Steam group, check out our GitHub, try out our games, and stay tuned for future releases. Every follow, download, and bit of support helps us grow and create even more amazing games!
 
-**Visit our itch.io page:**
-https://tplgstudio.itch.io/
+**Visit our pages:**
+
+- **itch.io:** https://tplgstudio.itch.io/
+- **Steam Group:** https://steamcommunity.com/groups/TPLGStudio
+- **GitHub:** https://github.com/TPLG-Studio/Welcome-To-TPLG-Studio
 
 Thank you for your time and for being part of our journey!
 
